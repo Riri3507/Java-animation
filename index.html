@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartTech Interactive Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SmartTech Interactive</h1>
+        <p>Innovating the Future with Style and Function</p>
+    </header>
+
+    <!-- PART 1: CSS Animation Preview -->
+    <section id="css-animation">
+        <h2>Our Dynamic SmartTech Button</h2>
+        <button class="smart-btn">Hover Me</button>
+    </section>
+
+    <!-- PART 2 & 3: JS + CSS Animation -->
+    <section id="js-animation">
+        <h2>Animate the Box</h2>
+        <div id="animate-box"></div>
+        <button onclick="triggerBoxAnimation('slide')">Slide</button>
+        <button onclick="triggerBoxAnimation('fade')">Fade</button>
+    </section>
+
+    <!-- Example of a Popup Modal -->
+    <section>
+        <button id="showModalBtn">Show SmartTech Info</button>
+    </section>
+
+    <div id="modal">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+            <h2>About SmartTech</h2>
+            <p>We build intelligent, end-to-end digital solutions that inspire and perform.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
